@@ -376,10 +376,7 @@ saveBtn.addEventListener("click", function(){
 
 updateBtn.addEventListener("click", function(){
 
-       if(!validateForm())
-    {
-        return;
-    }
+   
 
     let jsonObj = {
 
@@ -395,20 +392,15 @@ updateBtn.addEventListener("click", function(){
     let request = createUPDATERecordRequest(
 
         token,
-
         JSON.stringify(jsonObj),
-
         dbName,
-
         relationName,
-
         1
 
     );
 
 
     console.log("Update Request:", request);
-
 
 
     $.ajax({
@@ -444,7 +436,5 @@ updateBtn.addEventListener("click", function(){
 
     });
 
-
 });
-
 
