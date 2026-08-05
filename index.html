@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Enrollment Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h2>Student Enrollment Form</h2>
+
+    <div class="form-container">
+
+        <label>Roll No:</label>
+        <input type="text" id="rollNo" placeholder="Enter Roll No">
+
+
+        <label>Full Name:</label>
+        <input type="text" id="fullName" placeholder="Enter Full Name" disabled>
+
+
+        <label>Class:</label>
+        <input type="text" id="class" placeholder="Enter Class" disabled>
+
+
+        <label>Birth Date:</label>
+        <input type="date" id="birthDate" disabled>
+
+
+        <label>Address:</label>
+        <textarea id="address" placeholder="Enter Address" disabled></textarea>
+
+
+        <label>Enrollment Date:</label>
+        <input type="date" id="enrollmentDate" disabled>
+
+
+        <div class="buttons">
+
+            <button id="saveBtn" disabled>
+                Save
+            </button>
+
+            <button id="updateBtn" disabled>
+                Update
+            </button>
+
+            <button id="resetBtn">
+                Reset
+            </button>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- jQuery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+
+    <!-- JPDB Common JS -->
+    <script src="https://login2explore.com/jpdb/resources/js/0.0.3/jpdb-commons.js"></script>
+
+
+    <!-- Your Script -->
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
